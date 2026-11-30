@@ -140,7 +140,7 @@ Options -Indexes -MultiViews
 
 # SVGs dürfen kein Script ausführen, auch wenn sie direkt aufgerufen werden
 # (betrifft auch Mitglieder-Uploads über Gravity Forms in uploads/gravity_forms/)
-<FilesMatch "\.svg$">
+<FilesMatch "\.(?i:svg)$">
 	<IfModule mod_headers.c>
 		Header always set Content-Security-Policy "default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'none'"
 	</IfModule>
